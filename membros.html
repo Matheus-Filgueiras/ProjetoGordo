@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Membros — InfraCore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="Logo.jpeg" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        
+        <span class="brand-name">InfraCore</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="equipe.html">Equipe</a>
+        <a href="projeto.html">Projeto</a>
+        <a class="active" href="membros.html">Membros</a>
+        <a class="btn btn-primary" href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container auth">
+      <div class="panel">
+        <h1>Área do Membro</h1>
+        <p class="muted">Acesse para visualizar documentos, relatórios e “As-Built”.</p>
+
+        <form class="form" id="loginForm" onsubmit="return false;">
+          <label>E-mail</label>
+          <input type="email" id="email" placeholder="voce@empresa.com" required />
+          <label>Senha</label>
+          <input type="password" id="senha" placeholder="********" minlength="6" required />
+          <button class="btn btn-primary" id="loginBtn">Entrar</button>
+          <p class="muted tiny">* Área demonstrativa — integração real pode ser adicionada depois.</p>
+        </form>
+
+        <hr class="sep" />
+
+        <h2>Cadastro</h2>
+        <form class="form" id="signupForm" onsubmit="return false;">
+          <div class="grid-2">
+            <div>
+              <label>Nome completo</label>
+              <input type="text" id="nome" placeholder="Seu nome" required />
+            </div>
+            <div>
+              <label>Empresa</label>
+              <input type="text" id="empresa" placeholder="Sua empresa" />
+            </div>
+          </div>
+          <label>E-mail</label>
+          <input type="email" id="email2" placeholder="voce@empresa.com" required />
+          <label>Senha</label>
+          <input type="password" id="senha2" placeholder="********" minlength="6" required />
+          <button class="btn btn-secondary" id="signupBtn">Criar conta</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="foot-brand">
+        <img src="Logo.jpeg" alt="InfraCore" class="foot-logo" />
+        <p>Excelência não é opção, é padrão.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul class="foot-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="projeto.html">Projeto</a></li>
+          <li><a href="membros.html">Membros</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul class="foot-links">
+          <li><a href="mailto:contato@infracore.com.br">contato@infracore.com.br</a></li>
+          <li><a href="tel:(31)9 8370-1056">(31)9 8370-1056</a></li>
+          <li>Belo Horizonte — MG</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© <span id="year"></span> InfraCore. Todos os direitos reservados.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

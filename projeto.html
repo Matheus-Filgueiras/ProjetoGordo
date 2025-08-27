@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projeto — InfraCore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/logo.png" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="Logo.jpeg" alt="Logo InfraCore" class="brand-logo" />
+        <span class="brand-name">InfraCore</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="equipe.html">Equipe</a>
+        <a class="active" href="projeto.html">Projeto</a>
+        <a href="membros.html">Membros</a>
+        <a class="btn btn-primary" href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container narrow">
+      <h1>Escopo e Detalhes Técnicos</h1>
+      <p class="lead">Implantação completa de infraestrutura de rede com foco em desempenho, segurança e gestão.</p>
+
+      <section class="panel">
+        <h2>Escopo de Fornecimento</h2>
+        <ul class="list-dash">
+          <li>Cabeamento UTP Cat6 para dados e voz</li>
+          <li>Patch panels Cat6 e organização em mini-rack 6U</li>
+          <li>Switch gigabit para distribuição</li>
+          <li>4 pontos de rede para estações</li>
+          <li>Sistema CFTV com 2 câmeras IP e NVR (4 canais)</li>
+          <li>Testes de conformidade e certificação do cabeamento</li>
+          <li>Documentação “As-Built” (planta, LMD, relatórios e termo de recebimento)</li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>Boas Práticas e Normas</h2>
+        <ul class="list-check">
+          <li>Identificação/rotulagem de pontos, cabos e portas</li>
+          <li>Organização e observância de raio de curvatura</li>
+          <li>Conformidade com NBR 14565 (ABNT) e ANSI/TIA-568</li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>Arquitetura Lógica (exemplo)</h2>
+        <div class="grid-2">
+          <div>
+            <ul class="list-dash">
+              <li><strong>VLAN 10 — Dados</strong>: estações e servidores</li>
+              <li><strong>VLAN 20 — CFTV</strong>: câmeras IP e NVR</li>
+              <li><strong>VLAN 99 — Management</strong>: gerenciamento (opcional)</li>
+            </ul>
+            <p class="muted">Endereçamento (exemplo): 192.168.10.0/24 (Dados) e 192.168.20.0/24 (CFTV).</p>
+          </div>
+          <pre class="codebox">
+Internet → Roteador/Firewall → Switch Gigabit → Patch Panel
+                ├─ PCs (4)
+                └─ CFTV (NVR + 2 Câmeras)
+          </pre>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Lista de Materiais (LMD — estimativa)</h2>
+        <div class="table">
+          <div class="tr th">
+            <div>Item</div><div>Especificação</div><div>Qtde</div><div>Obs.</div>
+          </div>
+          <div class="tr"><div>Switch</div><div>Gigabit, 8 portas</div><div>1</div><div>Gerenciável (opcional)</div></div>
+          <div class="tr"><div>Patch Panel</div><div>Cat6, 24 portas</div><div>1</div><div>Com guia traseiro</div></div>
+          <div class="tr"><div>Mini-rack</div><div>6U, parede</div><div>1</div><div>Com ventilação</div></div>
+          <div class="tr"><div>Cabo UTP</div><div>Cat6 (cx 305m)</div><div>1</div><div>Marca de referência Furukawa</div></div>
+          <div class="tr"><div>Câmera IP</div><div>2MP dome/bullet</div><div>2</div><div>IP66, IR</div></div>
+          <div class="tr"><div>NVR</div><div>4 canais c/ HD 1TB</div><div>1</div><div>Gravação contínua</div></div>
+          <div class="tr"><div>Patch cords</div><div>Cat6, 1.5m</div><div>6</div><div>Para patch panel</div></div>
+          <div class="tr"><div>Keystone/Faceplates</div><div>Cat6</div><div>4</div><div>Pontos de rede</div></div>
+          <div class="tr"><div>Acessórios</div><div>Buchas, abraçadeiras</div><div>—</div><div>Consumíveis</div></div>
+        </div>
+        <p class="muted">Observação: valores e marcas podem variar conforme cotação e disponibilidade.</p>
+      </section>
+
+      <section class="panel">
+        <h2>Mão de Obra (exemplo de composição)</h2>
+        <div class="table">
+          <div class="tr th">
+            <div>Função</div><div>Qtd</div><div>Horas</div><div>Total</div>
+          </div>
+          <div class="tr"><div>Líder Técnico</div><div>1</div><div>90</div><div>R$ 18.000,00</div></div>
+          <div class="tr"><div>Gerente de Projeto</div><div>1</div><div>90</div><div>R$ 14.400,00</div></div>
+          <div class="tr"><div>Técnico de Rede</div><div>2</div><div>180</div><div>R$ 21.600,00</div></div>
+          <div class="tr"><div>Técnico CFTV</div><div>1</div><div>90</div><div>R$ 10.800,00</div></div>
+        </div>
+        <p class="strong total">Total estimado da mão de obra: R$ 64.800,00</p>
+        <p class="muted">Estimativa baseada em 15 dias úteis, 6h/dia por profissional.</p>
+      </section>
+
+      <section class="panel">
+        <h2>Prazo, Pagamento e Garantia</h2>
+        <ul class="list-dash">
+          <li><strong>Prazo</strong>: estimado em 15 dias úteis após aceite e sinal.</li>
+          <li><strong>Pagamento</strong>: 35% na aprovação + 65% na entrega final (“As-Built”).</li>
+          <li><strong>Garantia</strong>: 12 meses para serviços (equipamentos conforme fabricante).</li>
+          <li><strong>SLA</strong>: resposta em até 48 horas úteis para primeira análise.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="foot-brand">
+        <img src="Logo.jpeg" alt="InfraCore" class="foot-logo" />
+        <p>Excelência não é opção, é padrão.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul class="foot-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="equipe.html">Equipe</a></li>
+          <li><a href="membros.html">Membros</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul class="foot-links">
+          <li><a href="mailto:contato@infracore.com.br">contato@infracore.com.br</a></li>
+          <li><a href="tel:(31)9 8370-1056">(31)9 8370-1056</a></li>
+          <li>Belo Horizonte — MG</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© <span id="year"></span> InfraCore. Todos os direitos reservados.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

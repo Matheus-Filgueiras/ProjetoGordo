@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contato — InfraCore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/logo.png" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="Logo.jpeg" alt="Logo InfraCore" class="brand-logo" />
+        <span class="brand-name">InfraCore</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="equipe.html">Equipe</a>
+        <a href="projeto.html">Projeto</a>
+        <a href="membros.html">Membros</a>
+        <a class="btn btn-primary active" href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container grid-2 gap">
+      <section class="panel">
+        <h1>Fale com a InfraCore</h1>
+        <p class="lead">Envie sua mensagem e retornaremos com rapidez.</p>
+
+        <form class="form" id="contactForm" onsubmit="return false;">
+          <div class="grid-2">
+            <div>
+              <label>Nome</label>
+              <input type="text" id="c_nome" placeholder="Seu nome" required />
+            </div>
+            <div>
+              <label>E-mail</label>
+              <input type="email" id="c_email" placeholder="voce@empresa.com" required />
+            </div>
+          </div>
+          <label>Assunto</label>
+          <input type="text" id="c_assunto" placeholder="Ex.: Cabeamento estruturado" required />
+          <label>Mensagem</label>
+          <textarea id="c_msg" rows="6" placeholder="Descreva a sua necessidade..." required></textarea>
+          <button class="btn btn-primary" id="sendBtn">Enviar</button>
+          <p class="tiny muted" id="formStatus"></p>
+        </form>
+      </section>
+
+      <aside class="panel">
+        <h2>Contato direto</h2>
+        <ul class="foot-links">
+          <li><a href="mailto:contato@infracore.com.br">contato@infracore.com.br</a></li>
+          <li><a href="tel:+553175077042">(31) 7507-7042</a></li>
+          <li>Site: www.infracore.com.br</li>
+          <li>Belo Horizonte — MG</li>
+        </ul>
+        <div class="divider"></div>
+        <h3>Horário</h3>
+        <p>Seg a Sex, 9h às 18h</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="foot-brand">
+        <img src="Logo.jpeg" alt="InfraCore" class="foot-logo" />
+        <p>Excelência não é opção, é padrão.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul class="foot-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="equipe.html">Equipe</a></li>
+          <li><a href="projeto.html">Projeto</a></li>
+          <li><a href="membros.html">Membros</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul class="foot-links">
+          <li><a href="mailto:contato@infracore.com.br">contato@infracore.com.br</a></li>
+          <li><a href="tel:(31)9 8370-1056">(31)9 8370-1056</a></li>
+          <li>Belo Horizonte — MG</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© <span id="year"></span> InfraCore. Todos os direitos reservados.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
